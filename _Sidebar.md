@@ -1,5 +1,5 @@
 #### Modelo conceptual
-* <a href="/Modelo-Conceptual-Dario">Modelo conceptual Dario</a>
+* <a href="https://github.com/oacevedop/wikiki_repo/wiki/Modelo-Conceptual-Dario">Modelo conceptual Dario</a>
 * Modelo concepual Oscar
 -----------
 #### Historias de usuario
